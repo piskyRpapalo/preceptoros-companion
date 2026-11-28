@@ -1,5 +1,11 @@
 # AGENTS.md — preceptoros-companion
 
+## Operational preflight · Native MCP first (2026-11-28)
+
+For operational work, first connect to the owner-provided PreceptorOS native MCP when available. Check ping, capabilities, the actual tool catalog and effective task authorization. Follow [Study · operational preflight](https://github.com/piskyRpapalo/study/blob/main/08-ai-fluency.md). Prefer native tools; external connectors are optional for a documented unmet need. Public contributors without private access may continue on permitted public sources.
+
+Report missing capabilities through the existing Mesa with sources, reuse, bounded changes, tests, measurable acceptance, risks and rollback. Improve the same native MCP; never create duplicate authority or bypass grants. Distinguish declared, connected, callable, authorized and measured. Existing owner decisions, privacy and exact-head review gates remain.
+
 Contract for house agents working in this repository.
 
 ## Office: the Navigator
